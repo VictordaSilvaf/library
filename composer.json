@@ -28,7 +28,7 @@
         "doctrine/orm": "^2.20",
         "php-di/php-di": "^7.1",
         "ramsey/uuid": "^4.9",
-        "slim/psr7": "^1.5",
+        "slim/psr7": "^1.8",
         "slim/slim": "^4.10"
     },
     "require-dev": {
